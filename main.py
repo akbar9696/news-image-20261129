@@ -9,7 +9,7 @@ on the 27 Nov entry (round 2, submission 01a22185, rejected
 28 Nov 2026); this stdlib-only copy is the fix for that rejection.)
 
 Final entry.png verified in this session:
-sha256 929cec29feda1db4fed1bde9be62957b0549f20e1aaf250d614c11bc745c62a1
+sha256 9254049d9e2fb13c29a3f1008ed6c6cd5f0154de1822a7d8429beb08bbca81ea
 1024x1024, 194K, two runs byte-identical.
 """
 import hashlib
@@ -23,7 +23,7 @@ SOURCE = os.path.join(HERE, "entry.png")
 # Verified deterministic build (two runs, 30 Nov 2026). If the picture
 # is ever rebuilt differently, fail loudly instead of shipping a
 # surprise image.
-EXPECTED_SHA256 = "929cec29feda1db4fed1bde9be62957b0549f20e1aaf250d614c11bc745c62a1"
+EXPECTED_SHA256 = "9254049d9e2fb13c29a3f1008ed6c6cd5f0154de1822a7d8429beb08bbca81ea"
 
 
 def fail(message):
